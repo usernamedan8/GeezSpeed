@@ -68,3 +68,7 @@ slot's limit, not the drive's. Both drives are rated around 5 GB/s in an x4 slot
 The FIKWOT measured only ~270 MB/s write on one cold run, then a steady 3,070 MB/s on the
 next. That was the drive busy with its own cache flush or cleanup. Run a few passes before
 you trust a single number.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
