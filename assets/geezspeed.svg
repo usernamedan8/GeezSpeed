@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bz" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f3f5"/><stop offset=".5" stop-color="#6b6f75"/><stop offset="1" stop-color="#d9dce0"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".5" cy=".35" r=".7">
+      <stop offset="0" stop-color="#3a3e45"/><stop offset="1" stop-color="#08090b"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#bz)"/>
+  <circle cx="64" cy="64" r="53" fill="url(#face)"/>
+  <path d="M27.4 85.1 A42 42 0 1 1 100.6 85.1" fill="none" stroke="#24272c" stroke-width="6"/>
+  <path d="M27.4 85.1 A42 42 0 0 1 93.7 34.3" fill="none" stroke="#3ad1ff" stroke-width="6"/>
+  <polygon points="61,68 67,60 94,36" fill="#ff5b3a"/>
+  <circle cx="64" cy="64" r="8" fill="#9a9ea5"/><circle cx="64" cy="64" r="4.5" fill="#15161a"/>
+  <text x="64" y="104" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="14" fill="#fff" letter-spacing="1">GS</text>
+</svg>
